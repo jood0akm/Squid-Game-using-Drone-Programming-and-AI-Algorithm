@@ -3,8 +3,8 @@
 
 An AI referee for **Red Light, Green Light** — built with a real DJI Tello drone, a camera, face recognition, and computer vision. The drone recognizes every player, monitors them continuously, and eliminates anyone who moves during a "red light" round — with photographic proof of every call.
 
-![Elimination evidence](docs/screenshots/elimination_evidence.jpg)
-![Win evidence](docs/screenshots/win_evidence.jpg)
+![Elimination evidence]("C:\Users\User\Desktop\game_try2_FIXED_KEEP_FLYING\game_try2\evidence\1787069529_Rahaf.jpg")
+![Win evidence]("C:\Users\User\Desktop\game_try2_FIXED_KEEP_FLYING\game_try2\evidence\1787163272219_Rahaf_win.jpg")
 
 *(Real frames captured by the running system — not staged renders. The yellow contour marks the exact pixels the motion detector flagged; the green box is a live face-recognition match, not a manually typed label.)*
 
